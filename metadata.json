@@ -1,0 +1,6 @@
+{
+  "name": "Delete",
+  "description": "An anti-doomscroll life operating system designed with a minimal interface to help reduce phone addiction and focus on daily life maintenance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
